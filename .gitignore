@@ -1,0 +1,20 @@
+# Configuraciones privadas y credenciales
+.env
+app/lib/config.dart
+
+# Datos del servidor, logs y modelos pesados
+server/data/
+server/pb_data/
+server/*.log
+*.gguf
+*.db
+__pycache__/
+*.pyc
+
+# Compilación de Flutter
+app/build/
+app/.dart_tool/
+app/.packages
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+*.apk
